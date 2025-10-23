@@ -4,4 +4,9 @@ git init
 u = no esta añadido
 a = añadido al control y revision
 m = archivo modifcado
-
+2. añadir archivos
+git add nombre_ archivo
+3. Guardar la version con el siquiente comando
+git commit -m "mensaje"
+3. -branches o ramas
+git branch = muestra todas las ramas existentes
