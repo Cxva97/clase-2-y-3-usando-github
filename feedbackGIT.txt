@@ -11,4 +11,4 @@ git commit -m "mensaje"
 3. -branches o ramas
 git branch = muestra todas las ramas existentes
 git branch nombre_rama 
-git checkout nombre_rama
+git checkout nombre_rama = cambiar a otras ramas
