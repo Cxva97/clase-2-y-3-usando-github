@@ -1,0 +1,7 @@
+git una herramienta para controlar versiones o el flujo de mi codigo.
+1. inicializar mi control de versiones
+git init
+u = no esta añadido
+a = añadido al control y revision
+m = archivo modifcado
+
