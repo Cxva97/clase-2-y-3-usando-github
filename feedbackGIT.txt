@@ -10,3 +10,5 @@ git add nombre_ archivo
 git commit -m "mensaje"
 3. -branches o ramas
 git branch = muestra todas las ramas existentes
+git branch nombre_rama 
+git checkout nombre_rama
