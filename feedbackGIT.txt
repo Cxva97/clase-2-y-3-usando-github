@@ -8,6 +8,7 @@ m = archivo modifcado
 git add nombre_ archivo
 3. Guardar la version con el siquiente comando
 git commit -m "mensaje"
+git commit -am "mensaje" AGREGAR Y GUARDA A LA VEZ
 3. -branches o ramas
 git branch = muestra todas las ramas existentes
 git branch nombre_rama 
