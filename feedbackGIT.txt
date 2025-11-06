@@ -16,3 +16,5 @@ git checkout nombre_rama = cambiar a otras ramas
 4. guardar cambios de una rama a otras
 git merge rama_a_unir (esto se hace desde el master)
 
+5 subir al git hub
+git push
