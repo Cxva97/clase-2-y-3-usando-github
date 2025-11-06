@@ -55,5 +55,8 @@ print(palabra.find('a')) # me va a dar la posicion de la letra A
 correo = "cesar@gmail.com"
 print(correo.endswith('@hotmail.com')) # devuelve verdadero si terina en el parametro caso contrario falso
 print(palabra.count('a')) # cuenta el elemento
+frase="estoy aprendiendo python, me gusta python"
+print(frase.replace('python','javascript')) # reemplaza una palabra o caracter
+
 #slicing fraccion o tomar una porcion
 print(palabra[5:]) # python es una lengua no inclusivo
